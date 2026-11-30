@@ -1,0 +1,35 @@
+<RCC>
+    <qresource prefix="/">
+        <file>sprites/andres.png</file>
+        <file>sprites/andres_asustado.png</file>
+        <file>sprites/bala.png</file>
+        <file>sprites/barril.png</file>
+        <file>sprites/botella.png</file>
+        <file>sprites/cerca.png</file>
+        <file>sprites/fondo_finca.png</file>
+        <file>sprites/fondo_restaurante.png</file>
+        <file>sprites/jefe.png</file>
+        <file>sprites/machete.png</file>
+        <file>sprites/machetero.png</file>
+        <file>sprites/marca_impacto.png</file>
+        <file>sprites/octavio.png</file>
+        <file>sprites/octavio_lateral.png</file>
+        <file>sprites/paca.png</file>
+        <file>sprites/pistolero.png</file>
+        <file>sprites/policia.png</file>
+        <file>sprites/tirador.png</file>
+        <file>sprites/tirador_agachado.png</file>
+        <file>sprites/tridente.png</file>
+        <file>sonidos/dash.wav</file>
+        <file>sonidos/derrota.wav</file>
+        <file>sonidos/disparo.wav</file>
+        <file>sonidos/golpe.wav</file>
+        <file>sonidos/machete.wav</file>
+        <file>sonidos/musica_finca.wav</file>
+        <file>sonidos/musica_restaurante.wav</file>
+        <file>sonidos/rebote.wav</file>
+        <file>sonidos/sirena.wav</file>
+        <file>sonidos/trago.wav</file>
+        <file>sonidos/victoria.wav</file>
+    </qresource>
+</RCC>
